@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller 打包产物（exe 请发到 Releases，不要提交进仓库）
+build/
+dist/
+*.spec
+*.exe
+
+# 生成的图标（可由 make_icon.py 重新生成）
+icon.ico
+icon_preview.png
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
